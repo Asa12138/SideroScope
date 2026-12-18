@@ -1,0 +1,7 @@
+sample_id	species_id	abundance
+Oral_S1	ecoli_enterobactin_locus	0.82
+Oral_S1	commensal_xenosiderophore	0.03
+Oral_S1	fragmented_yersiniabactin_mag	0.15
+Gut_S1	ecoli_enterobactin_locus	0.28
+Gut_S1	commensal_xenosiderophore	0.52
+Gut_S1	fragmented_yersiniabactin_mag	0.20

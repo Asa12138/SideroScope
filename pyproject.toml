@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sideroscope"
+version = "2.0.0"
+description = "Annotate siderophore genes, biosynthetic/uptake gene clusters, and candidate compounds from microbial genomes, MAGs, and proteins."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24"]
+keywords = [
+    "bioinformatics",
+    "siderophore",
+    "genome-annotation",
+    "biosynthetic-gene-clusters",
+    "metagenomics",
+    "microbiome",
+    "iron-acquisition",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.urls]
+Homepage = "https://github.com/Asa12138/SideroScope"
+Repository = "https://github.com/Asa12138/SideroScope"
+Database = "https://github.com/Asa12138/SideroDB"
+Issues = "https://github.com/Asa12138/SideroScope/issues"
+
+[project.scripts]
+sideroscope = "sideroscope.app:main"
+
+[tool.setuptools]
+packages = ["sideroscope"]
+package-dir = {"" = "src"}
+include-package-data = false
+
+[tool.setuptools.package-data]
+sideroscope = [
+    "example_data/*",
+    "models_data/*.npz",
+    "models_data/*.json",
+]

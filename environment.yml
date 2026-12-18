@@ -1,0 +1,14 @@
+name: sideroscope
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python >=3.10
+  - numpy >=1.24
+  - pip
+  # Optional external ORF calling & homology/profile accelerators
+  - prodigal >=2.6.3
+  - diamond >=2.1
+  - hmmer >=3.3.2
+  - pip:
+      - .

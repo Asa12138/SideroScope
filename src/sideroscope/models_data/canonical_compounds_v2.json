@@ -1,0 +1,867 @@
+{
+  "achromobactin": {
+    "family": "achromobactin",
+    "projected": 0,
+    "n_siderodb_structures": 2,
+    "compound_id": "SD2-EB2D1DFE7ACBE517",
+    "compound_name": "Achromobactin",
+    "molecular_formula": "C22H29N3O16",
+    "average_mass": 591.479,
+    "inchikey": "JIVPNYWQBCSFIL-MAVSXWESSA-N",
+    "smiles": "O=C(C[C@@](O)(CC(=O)OCCN1C(=O)CCC1(O)C(=O)O)C(=O)O)NCCC(C(=O)O)N1C(=O)CCC1(O)C(=O)O",
+    "chelator_ligand": "Alpha-Hydroxycarboxylate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 2,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-B1B1DA46E0BE93CF",
+        "compound_name": "achromobactin",
+        "molecular_formula": "C22H29N3O16",
+        "average_mass": 591.479,
+        "inchikey": "JIVPNYWQBCSFIL-FGEFWNASSA-N"
+      }
+    ]
+  },
+  "acinetobactin": {
+    "family": "acinetobactin",
+    "projected": 1,
+    "n_siderodb_structures": 3,
+    "compound_id": "SD2-73863FE093A3F8C8",
+    "compound_name": "Acinetobactin",
+    "molecular_formula": "C16H18N4O5",
+    "average_mass": 346.343,
+    "inchikey": "YQXURFXJBIFMOA-ZANVPECISA-N",
+    "smiles": "C[C@@H]1ON(CCc2c[nH]cn2)C(=O)[C@H]1NC(=O)c1cccc(O)c1O",
+    "chelator_ligand": "Catecholate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 2,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-120B6BC0DA7C89D8",
+        "compound_name": "acinetobactin",
+        "molecular_formula": "C16H18N4O5",
+        "average_mass": 346.343,
+        "inchikey": "YQXURFXJBIFMOA-ZANVPECISA-N"
+      },
+      {
+        "compound_id": "SD2-4BEFD2DFB4ADE447",
+        "compound_name": "Preacinetobactin",
+        "molecular_formula": "C16H18N4O5",
+        "average_mass": 346.343,
+        "inchikey": "FCWIGDCVHNNXFS-NOZJJQNGSA-N"
+      }
+    ]
+  },
+  "aerobactin": {
+    "family": "aerobactin",
+    "projected": 1,
+    "n_siderodb_structures": 1,
+    "compound_id": "SD2-19DB681F13BE1818",
+    "compound_name": "Aerobactin",
+    "molecular_formula": "C22H36N4O13",
+    "average_mass": 564.545,
+    "inchikey": "KDHHWXGBNUCREU-HOTGVXAUSA-N",
+    "smiles": "CC(=O)N(O)CCCC[C@H](NC(=O)CC(O)(CC(=O)N[C@@H](CCCCN(O)C(C)=O)C(=O)O)C(=O)O)C(=O)O",
+    "chelator_ligand": "Alpha-Hydroxycarboxylate/Hydroxamate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 12,
+    "n_bgc_products": 3,
+    "top_congeners": []
+  },
+  "alcaligin": {
+    "family": "alcaligin",
+    "projected": 0,
+    "n_siderodb_structures": 1,
+    "compound_id": "SD2-4FFD61362576628B",
+    "compound_name": "Alcaligin",
+    "molecular_formula": "C16H28N4O8",
+    "average_mass": 404.42,
+    "inchikey": "OZZLZFXDNDCIOU-RYUDHWBXSA-N",
+    "smiles": "O=C1CCC(=O)N(O)CC[C@H](O)CNC(=O)CCC(=O)N(O)CC[C@H](O)CN1",
+    "chelator_ligand": "Hydroxamate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 3,
+    "n_bgc_products": 0,
+    "top_congeners": []
+  },
+  "anguibactin": {
+    "family": "anguibactin",
+    "projected": 0,
+    "n_siderodb_structures": 2,
+    "compound_id": "SD2-247AABFFB56B90E6",
+    "compound_name": "Anguibactin",
+    "molecular_formula": "C15H16N4O4S",
+    "average_mass": 348.384,
+    "inchikey": "GBKVAPJMXMGXJK-UHFFFAOYSA-N",
+    "smiles": "O=C(C1CSC(c2cccc(O)c2O)=N1)N(O)CCc1cnc[nH]1",
+    "chelator_ligand": "Hydroxamate/Hydroxyphenylthiazoline",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 3,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-36E43A375DB1C408",
+        "compound_name": "anguibactin",
+        "molecular_formula": "C15H16N4O4S",
+        "average_mass": 348.384,
+        "inchikey": "GBKVAPJMXMGXJK-NSHDSACASA-N"
+      }
+    ]
+  },
+  "bacillibactin": {
+    "family": "bacillibactin",
+    "projected": 1,
+    "n_siderodb_structures": 6,
+    "compound_id": "SD2-91BB3FDF808C73DC",
+    "compound_name": "Bacillibactin",
+    "molecular_formula": "C39H42N6O18",
+    "average_mass": 882.789,
+    "inchikey": "RCQTVEFBFUNTGM-BDVHUIKKSA-N",
+    "smiles": "C[C@H]1OC(=O)[C@@H](NC(=O)CNC(=O)c2cccc(O)c2O)[C@@H](C)OC(=O)[C@@H](NC(=O)CNC(=O)c2cccc(O)c2O)[C@@H](C)OC(=O)[C@H]1NC(=O)CNC(=O)c1cccc(O)c1O",
+    "chelator_ligand": "Catecholate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 5,
+    "n_bgc_products": 3,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-389E8D043EEACB36",
+        "compound_name": "Bacillibactin E",
+        "molecular_formula": "C38H41N7O16",
+        "average_mass": 851.779,
+        "inchikey": "LDHAKJTXVVUFRN-QUEONAEMSA-N"
+      },
+      {
+        "compound_id": "SD2-4948085E73887287",
+        "compound_name": "Bacillibactin F",
+        "molecular_formula": "C39H42N6O16",
+        "average_mass": 850.791,
+        "inchikey": "CCPWZQKXETYNMM-ZGWIECESSA-N"
+      },
+      {
+        "compound_id": "SD2-8D92DEC4BF570A2B",
+        "compound_name": "Bacillibactin B",
+        "molecular_formula": "C39H44N6O19",
+        "average_mass": 900.804,
+        "inchikey": "LDEIYMWHXAQJSA-BDVHUIKKSA-N"
+      },
+      {
+        "compound_id": "SD2-0D72FDD8EDEF0F2B",
+        "compound_name": "Bacillibactin C",
+        "molecular_formula": "C26H30N4O13",
+        "average_mass": 606.541,
+        "inchikey": "PBBQVMAFTMEVMY-ZDEMKHDWSA-N"
+      }
+    ]
+  },
+  "chrysobactin": {
+    "family": "chrysobactin",
+    "projected": 0,
+    "n_siderodb_structures": 1,
+    "compound_id": "SD2-9161F449B493A676",
+    "compound_name": "Chrysobactin",
+    "molecular_formula": "C16H23N3O7",
+    "average_mass": 369.374,
+    "inchikey": "NNTXFOAPABMVEG-MNOVXSKESA-N",
+    "smiles": "NCCCC[C@@H](NC(=O)c1cccc(O)c1O)C(=O)N[C@@H](CO)C(=O)O",
+    "chelator_ligand": "Alpha-Aminocarboxylate/Catecholate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 3,
+    "n_bgc_products": 1,
+    "top_congeners": []
+  },
+  "coelichelin": {
+    "family": "coelichelin",
+    "projected": 0,
+    "n_siderodb_structures": 2,
+    "compound_id": "SD2-D975E70703305E09",
+    "compound_name": "Coelichelin",
+    "molecular_formula": "C21H39N7O11",
+    "average_mass": 565.581,
+    "inchikey": "ZPJLQAOTGYKOBJ-OVYGPGRDSA-N",
+    "smiles": "C[C@@H](O)[C@@H](NC(=O)[C@H](N)CCCN(O)C=O)C(=O)N(O)CCC[C@H](NC(=O)[C@H](N)CCCN(O)C=O)C(=O)O",
+    "chelator_ligand": "Hydroxamate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 4,
+    "n_bgc_products": 1,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-7130227A6912DCC6",
+        "compound_name": "Coelichelin 01",
+        "molecular_formula": "C19H34N6O9",
+        "average_mass": 490.514,
+        "inchikey": "JXODTSNCWUHTJH-UHFFFAOYSA-N"
+      }
+    ]
+  },
+  "desferrioxamine": {
+    "family": "desferrioxamine",
+    "projected": 1,
+    "n_siderodb_structures": 107,
+    "compound_id": "SD2-D046A859721FF024",
+    "compound_name": "Desferrioxamine B",
+    "molecular_formula": "C25H48N6O8",
+    "average_mass": 560.693,
+    "inchikey": "UBQYURCVBFRUQT-UHFFFAOYSA-N",
+    "smiles": "CC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCN",
+    "chelator_ligand": "Hydroxamate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 19,
+    "n_bgc_products": 5,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-7E117D9FDA81070D",
+        "compound_name": "Desferrioxamine E",
+        "molecular_formula": "C27H48N6O9",
+        "average_mass": 600.714,
+        "inchikey": "NHKCCADZVLTPPO-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-1708453EEF17033C",
+        "compound_name": "Desferrioxamine D1",
+        "molecular_formula": "C27H50N6O9",
+        "average_mass": 602.73,
+        "inchikey": "IEYBTYRDMTXDKO-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-2551FA7C746CB90C",
+        "compound_name": "Desferrioxamine D2",
+        "molecular_formula": "C26H46N6O9",
+        "average_mass": 586.687,
+        "inchikey": "SXTGVXKFOVZYIK-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-BD34C8ED79E39483",
+        "compound_name": "Desferrioxamine G1",
+        "molecular_formula": "C27H50N6O10",
+        "average_mass": 618.729,
+        "inchikey": "MIVGUYBAQIHKPJ-UHFFFAOYSA-N"
+      }
+    ]
+  },
+  "enterobactin": {
+    "family": "enterobactin",
+    "projected": 1,
+    "n_siderodb_structures": 7,
+    "compound_id": "SD2-4A7775CDC3624818",
+    "compound_name": "Enterobactin",
+    "molecular_formula": "C30H27N3O15",
+    "average_mass": 669.552,
+    "inchikey": "SERBHKJMVBATSJ-BZSNNMDCSA-N",
+    "smiles": "O=C(N[C@H]1COC(=O)[C@@H](NC(=O)c2cccc(O)c2O)COC(=O)[C@@H](NC(=O)c2cccc(O)c2O)COC1=O)c1cccc(O)c1O",
+    "chelator_ligand": "Catecholate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 32,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-48B3CD5362FE15AE",
+        "compound_name": "Salmochelin S4",
+        "molecular_formula": "C42H47N3O25",
+        "average_mass": 993.834,
+        "inchikey": "NIGHGCIRXQBJIN-VUCKQUTDSA-N"
+      },
+      {
+        "compound_id": "SD2-77E60646199D8C0E",
+        "compound_name": "Amphi-enterobactin",
+        "molecular_formula": "C45H54N4O18",
+        "average_mass": 938.937,
+        "inchikey": "ZKZNAZBSTNVHBZ-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-2FDE7C855956A605",
+        "compound_name": "Amphi-enterobactin C12-OH",
+        "molecular_formula": "C45H54N4O19",
+        "average_mass": 954.936,
+        "inchikey": "AFBSGQPOTIOCSW-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-1EE856F809295CFC",
+        "compound_name": "Linear enterobactin",
+        "molecular_formula": "C30H29N3O16",
+        "average_mass": 687.567,
+        "inchikey": "NTWRWGRCGVKQNS-BZSNNMDCSA-N"
+      }
+    ]
+  },
+  "ferrichrome_hydroxamate": {
+    "family": "ferrichrome_hydroxamate",
+    "projected": 1,
+    "n_siderodb_structures": 8,
+    "compound_id": "SD2-3836F73FB092B05F",
+    "compound_name": "Ferrichrome",
+    "molecular_formula": "C27H45N9O12",
+    "average_mass": 687.708,
+    "inchikey": "ZFDAUYPBCXMSBF-ACRUOGEOSA-N",
+    "smiles": "CC(=O)N(O)CCC[C@@H]1NC(=O)CNC(=O)CNC(=O)CNC(=O)[C@H](CCCN(O)C(C)=O)NC(=O)[C@H](CCCN(O)C(C)=O)NC1=O",
+    "chelator_ligand": "Hydroxamate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 9,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-9C2996BDECE04E49",
+        "compound_name": "ferrichrome",
+        "molecular_formula": "C27H45N9O12",
+        "average_mass": 687.708,
+        "inchikey": "ZFDAUYPBCXMSBF-HBMCJLEFSA-N"
+      },
+      {
+        "compound_id": "SD2-572A86A6A8ADB1F7",
+        "compound_name": "Ferrichrome C",
+        "molecular_formula": "C28H47N9O12",
+        "average_mass": 701.735,
+        "inchikey": "SAEYFHBVMXEKNF-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-3413D753861D631A",
+        "compound_name": "Ferrichrome A",
+        "molecular_formula": "C40H61N9O18",
+        "average_mass": 955.973,
+        "inchikey": "IEPNZJVZELWURC-LGBOEXNSSA-N"
+      },
+      {
+        "compound_id": "SD2-A9A964BC7C635C2E",
+        "compound_name": "ferrichrome A",
+        "molecular_formula": "C41H61N9O20",
+        "average_mass": 999.982,
+        "inchikey": "DKSPATNIHZSGOP-VFIYTWTNSA-N"
+      }
+    ]
+  },
+  "fimsbactin": {
+    "family": "fimsbactin",
+    "projected": 0,
+    "n_siderodb_structures": 8,
+    "compound_id": "SD2-B5135BD9E82AF8DF",
+    "compound_name": "Fimsbactin A",
+    "molecular_formula": "C26H30N4O11",
+    "average_mass": 574.543,
+    "inchikey": "GUYAPGULLNBOCI-ROUUACIJSA-N",
+    "smiles": "CC(=O)N(O)CCCCNC(=O)[C@H](COC(=O)c1cccc(O)c1O)NC(=O)[C@@H]1COC(c2cccc(O)c2O)=N1",
+    "chelator_ligand": "Catecholate/Hydroxamate/Hydroxyphenyloxazoline/Phenolate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 2,
+    "n_bgc_products": 1,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-495EB32344B1C53D",
+        "compound_name": "Fimsbactin B",
+        "molecular_formula": "C27H32N4O11",
+        "average_mass": 588.57,
+        "inchikey": "UEUUKYCTOZDARB-IBZMOEQTSA-N"
+      },
+      {
+        "compound_id": "SD2-1C45B0618CF11BE9",
+        "compound_name": "Fimsbactin C",
+        "molecular_formula": "C28H34N4O11",
+        "average_mass": 602.597,
+        "inchikey": "RUWXGLOMCAWQQD-SDVFQCAASA-N"
+      },
+      {
+        "compound_id": "SD2-347ED5929EE6D10F",
+        "compound_name": "Fimsbactin D",
+        "molecular_formula": "C25H28N4O10",
+        "average_mass": 544.517,
+        "inchikey": "AIGALQWZVLEUFI-IRXDYDNUSA-N"
+      },
+      {
+        "compound_id": "SD2-363C7C93F8E8EF74",
+        "compound_name": "Fimsbactin E",
+        "molecular_formula": "C20H18N2O10",
+        "average_mass": 446.368,
+        "inchikey": "COTAVYXDLPLEBS-RYUDHWBXSA-N"
+      }
+    ]
+  },
+  "mycobactin": {
+    "family": "mycobactin",
+    "projected": 0,
+    "n_siderodb_structures": 21,
+    "compound_id": "SD2-378A0AE2B22E00BE",
+    "compound_name": "Mycobactin NA",
+    "molecular_formula": "C40H61N5O10",
+    "average_mass": 771.953,
+    "inchikey": "WMRMMUBUSZFGTF-RWQIXQOTSA-N",
+    "smiles": "CCCCCCCCCCC[C@H](OC(=O)[C@H](CCCCN(O)C(C)=O)NC(=O)c1nc(-c2ccccc2O)oc1C)[C@@H](C)C(=O)N[C@@H]1CCCCN(O)C1=O",
+    "chelator_ligand": "Hydroxamate/Hydroxyphenyloxazoline",
+    "biosynthetic_route": "Hybrid NRPS/PKS",
+    "n_reports": 2,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-A2BC1B6D2BE5669A",
+        "compound_name": "Mycobactin P",
+        "molecular_formula": "C47H75N5O10",
+        "average_mass": 870.142,
+        "inchikey": "XZGYBQIQSLSHDH-COEJQBHMSA-N"
+      },
+      {
+        "compound_id": "SD2-039C797A61AFB8EF",
+        "compound_name": "Mycobactin A",
+        "molecular_formula": "C41H63N5O10",
+        "average_mass": 785.98,
+        "inchikey": "LOJHWLYJCCOINJ-QYFDFMOUSA-N"
+      },
+      {
+        "compound_id": "SD2-FDFAD4BB35EFFA69",
+        "compound_name": "Mycobactin Ab",
+        "molecular_formula": "C43H69N5O10",
+        "average_mass": 816.05,
+        "inchikey": "CKICSSGVOUYIAL-RGMRQNNBSA-N"
+      },
+      {
+        "compound_id": "SD2-990F723BACDD07FE",
+        "compound_name": "Mycobactin Av",
+        "molecular_formula": "C48H77N5O10",
+        "average_mass": 884.169,
+        "inchikey": "TWRSUBLQOTUHBT-LJZNEFIASA-N"
+      }
+    ]
+  },
+  "ornibactin": {
+    "family": "ornibactin",
+    "projected": 0,
+    "n_siderodb_structures": 4,
+    "compound_id": "SD2-244215F0765D3034",
+    "compound_name": "Ornibactin C8",
+    "molecular_formula": "C30H56N8O13",
+    "average_mass": 736.821,
+    "inchikey": "NJIOFEXYZOVVKA-CNWLBLOZSA-N",
+    "smiles": "CCCCCC(O)CC(=O)N(O)CCC[C@H](N)C(=O)N[C@@H](C(=O)N[C@@H](CO)C(=O)N[C@@H](CCCN(O)C=O)C(=O)NCCCCN)C(O)C(=O)O",
+    "chelator_ligand": "Alpha-Hydroxycarboxylate/Hydroxamate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 5,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-0807D39701ACB39D",
+        "compound_name": "Ornibactin C6",
+        "molecular_formula": "C28H52N8O13",
+        "average_mass": 708.767,
+        "inchikey": "ZQCAUNGVEIYRKP-RZPULFLRSA-N"
+      },
+      {
+        "compound_id": "SD2-FFAA41476BF37C55",
+        "compound_name": "Ornibactin C4",
+        "molecular_formula": "C26H48N8O13",
+        "average_mass": 680.713,
+        "inchikey": "CODGHFHXEFKOMN-NYTJOABPSA-N"
+      },
+      {
+        "compound_id": "SD2-CF0DBAD9B1A1E8D7",
+        "compound_name": "Ornibactin 790",
+        "molecular_formula": "C34H47N9O11S",
+        "average_mass": 789.869,
+        "inchikey": "LKJYTPXQFSWBEL-HLFGODPTSA-N"
+      }
+    ]
+  },
+  "petrobactin": {
+    "family": "petrobactin",
+    "projected": 0,
+    "n_siderodb_structures": 4,
+    "compound_id": "SD2-7A77B7D3E7F35731",
+    "compound_name": "Petrobactin",
+    "molecular_formula": "C34H50N6O11",
+    "average_mass": 718.805,
+    "inchikey": "GKIMOVAPSAVJHZ-UHFFFAOYSA-N",
+    "smiles": "O=C(CC(O)(CC(=O)NCCCCNCCCNC(=O)c1ccc(O)c(O)c1)C(=O)O)NCCCCNCCCNC(=O)c1ccc(O)c(O)c1",
+    "chelator_ligand": "Alpha-Hydroxycarboxylate/Catecholate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 4,
+    "n_bgc_products": 1,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-374D8490ACF59693",
+        "compound_name": "Petrobactin disulfonate",
+        "molecular_formula": "C34H50N6O17S2",
+        "average_mass": 878.933,
+        "inchikey": "XCHDEAPIFNNNPP-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-8EAA9DF14AF2B157",
+        "compound_name": "Petrobactin sulfate",
+        "molecular_formula": "C34H50N6O14S",
+        "average_mass": 798.869,
+        "inchikey": "QBIVVKGXMPVSSY-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-EDACE30A73BD9C44",
+        "compound_name": "Petrobactin disulphonate",
+        "molecular_formula": "C33H48N6O17S2",
+        "average_mass": 864.906,
+        "inchikey": "INEBHVJGRUNOLI-MGBGTMOVSA-N"
+      }
+    ]
+  },
+  "putrebactin_bisucaberin": {
+    "family": "putrebactin_bisucaberin",
+    "projected": 0,
+    "n_siderodb_structures": 11,
+    "compound_id": "SD2-69A3B16251B089F6",
+    "compound_name": "Putrebactin",
+    "molecular_formula": "C16H28N4O6",
+    "average_mass": 372.422,
+    "inchikey": "ONQBBCUWASUJGE-UHFFFAOYSA-N",
+    "smiles": "O=C1CCC(=O)N(O)CCCCNC(=O)CCC(=O)N(O)CCCCN1",
+    "chelator_ligand": "Hydroxamate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 1,
+    "n_bgc_products": 1,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-375CA76E6171E1C8",
+        "compound_name": "Bisucaberin",
+        "molecular_formula": "C18H32N4O6",
+        "average_mass": 400.476,
+        "inchikey": "GTADQMQBQBOJIO-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-E1534E69A750D470",
+        "compound_name": "Bisucaberin 01",
+        "molecular_formula": "C20H34N4O7",
+        "average_mass": 442.513,
+        "inchikey": "UFIXUNOFJJIJRJ-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-807FA33980084786",
+        "compound_name": "Bisucaberin 03",
+        "molecular_formula": "C19H32N4O7",
+        "average_mass": 428.486,
+        "inchikey": "OMLYPPBBNYYGKC-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-E06403B84015F5A5",
+        "compound_name": "Bisucaberin 02",
+        "molecular_formula": "C19H36N4O7",
+        "average_mass": 432.518,
+        "inchikey": "IEMQORBGCMGSMY-UHFFFAOYSA-N"
+      }
+    ]
+  },
+  "pyochelin": {
+    "family": "pyochelin",
+    "projected": 0,
+    "n_siderodb_structures": 3,
+    "compound_id": "SD2-E99814229B453D0F",
+    "compound_name": "Pyochelin",
+    "molecular_formula": "C14H16N2O3S2",
+    "average_mass": 324.427,
+    "inchikey": "NYBZAGXTZXPYND-GDVCOKDOSA-N",
+    "smiles": "CN1C([C@H]2CSC(c3ccccc3O)=N2)SC[C@H]1C(=O)O",
+    "chelator_ligand": "Alpha-Aminocarboxylate/Hydroxyphenylthiazoline",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 6,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-E76E61EBADFD0FD6",
+        "compound_name": "pyochelin",
+        "molecular_formula": "C14H16N2O3S2",
+        "average_mass": 324.427,
+        "inchikey": "NYBZAGXTZXPYND-GBIKHYSHSA-N"
+      },
+      {
+        "compound_id": "SD2-DF40D70D7FA6BC11",
+        "compound_name": "Enantio-pyochelin",
+        "molecular_formula": "C14H16N2O3S2",
+        "average_mass": 324.427,
+        "inchikey": "NYBZAGXTZXPYND-CWSCBRNRSA-N"
+      }
+    ]
+  },
+  "pyoverdine": {
+    "family": "pyoverdine",
+    "projected": 0,
+    "n_siderodb_structures": 80,
+    "compound_id": "SD2-356C14E50E264F1B",
+    "compound_name": "Pyoverdine 7.14",
+    "molecular_formula": "C49H72N16O19",
+    "average_mass": 1189.208,
+    "inchikey": "FYNACMWIHBWFKQ-JLGRPFFMSA-N",
+    "smiles": "CC(=O)N(O)CCC[C@H](NC(=O)[C@@H](CCC(N)=O)NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CCCN(O)C=O)NC(=O)[C@@H]1CCN=C([C@@H](CO)NC(=O)C2CCNC3C(NC(=O)CCC(N)=O)=Cc4cc(O)c(O)cc4N23)N1)C(=O)NCC(=O)O",
+    "chelator_ligand": "Catecholate/Hydroxamate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 4,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-8FD508D58E497E62",
+        "compound_name": "Pyoverdine 7.5",
+        "molecular_formula": "C45H67N13O19",
+        "average_mass": 1094.103,
+        "inchikey": "OIHVZQBZDCPVLF-XCQZNINLSA-N"
+      },
+      {
+        "compound_id": "SD2-F27279CFC7C6A861",
+        "compound_name": "Pyoverdine 8.2",
+        "molecular_formula": "C46H65N13O22",
+        "average_mass": 1152.095,
+        "inchikey": "JYKQRCCKJUSAKM-DQFQAMCHSA-N"
+      },
+      {
+        "compound_id": "SD2-ADFF8E21DD3E674F",
+        "compound_name": "Pyoverdine 8.8",
+        "molecular_formula": "C55H84N16O20",
+        "average_mass": 1289.369,
+        "inchikey": "JMAGPNYCJJQKFP-MUDIYAMPSA-N"
+      },
+      {
+        "compound_id": "SD2-7CF7FF4AD73E0CEC",
+        "compound_name": "Pyoverdine 9.8",
+        "molecular_formula": "C56H85N15O24",
+        "average_mass": 1352.377,
+        "inchikey": "MCKPRHRTFABCHM-LZBFMGDDSA-N"
+      }
+    ]
+  },
+  "rhizobactin_schizokinen": {
+    "family": "rhizobactin_schizokinen",
+    "projected": 0,
+    "n_siderodb_structures": 8,
+    "compound_id": "SD2-29642F7AFF8EC44C",
+    "compound_name": "Schizokinen",
+    "molecular_formula": "C16H28N4O9",
+    "average_mass": 420.419,
+    "inchikey": "YILWWVUXGMGOAM-UHFFFAOYSA-N",
+    "smiles": "CC(=O)N(O)CCCNC(=O)CC(O)(CC(=O)NCCCN(O)C(C)=O)C(=O)O",
+    "chelator_ligand": "Alpha-Hydroxycarboxylate/Hydroxamate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 4,
+    "n_bgc_products": 2,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-668F79EA628F0860",
+        "compound_name": "Rhizobactin",
+        "molecular_formula": "C15H27N3O8",
+        "average_mass": 377.394,
+        "inchikey": "WLQOWIYGAYASCA-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-C613EA142C0E4616",
+        "compound_name": "rhizobactin",
+        "molecular_formula": "C15H27N3O8",
+        "average_mass": 377.394,
+        "inchikey": "WLQOWIYGAYASCA-GARJFASQSA-N"
+      },
+      {
+        "compound_id": "SD2-51B44F039FBE3F8A",
+        "compound_name": "Rhizobactin 1021",
+        "molecular_formula": "C24H42N4O9",
+        "average_mass": 530.619,
+        "inchikey": "WRSKPFYPBJAAEG-FMIVXFBMSA-N"
+      },
+      {
+        "compound_id": "SD2-9E11371BF5B72FBE",
+        "compound_name": "Rhizobactin B",
+        "molecular_formula": "C16H29N3O8",
+        "average_mass": 391.421,
+        "inchikey": "SHARNUIERHXMJM-UHFFFAOYSA-N"
+      }
+    ]
+  },
+  "salmochelin": {
+    "family": "salmochelin",
+    "projected": 1,
+    "n_siderodb_structures": 8,
+    "compound_id": "SD2-1D16EC1206057D3C",
+    "compound_name": "Salmochelin S2",
+    "molecular_formula": "C42H49N3O26",
+    "average_mass": 1011.849,
+    "inchikey": "KOWIASWMTAELML-UHFFFAOYSA-N",
+    "smiles": "O=C(NC(COC(=O)C(COC(=O)C(CO)NC(=O)c1cccc(O)c1O)NC(=O)c1cc(C2OC(CO)C(O)C(O)C2O)cc(O)c1O)C(=O)O)c1cc(C2OC(CO)C(O)C(O)C2O)cc(O)c1O",
+    "chelator_ligand": "Catecholate",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 19,
+    "n_bgc_products": 1,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-4985CDE0D5588CEA",
+        "compound_name": "Salmochelin S1",
+        "molecular_formula": "C26H30N2O16",
+        "average_mass": 626.524,
+        "inchikey": "RBHVQKAOTZBBEL-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-48B3CD5362FE15AE",
+        "compound_name": "Salmochelin S4",
+        "molecular_formula": "C42H47N3O25",
+        "average_mass": 993.834,
+        "inchikey": "NIGHGCIRXQBJIN-VUCKQUTDSA-N"
+      },
+      {
+        "compound_id": "SD2-FE6434826E259419",
+        "compound_name": "Salmochelin SX",
+        "molecular_formula": "C16H21NO11",
+        "average_mass": 403.34,
+        "inchikey": "DZGUVNHTZMXFAA-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-D26030E278479BB0",
+        "compound_name": "Salmochelin MGE",
+        "molecular_formula": "C36H37N3O20",
+        "average_mass": 831.693,
+        "inchikey": "OZCSADRHPOQOPI-AEZKMRPASA-N"
+      }
+    ]
+  },
+  "staphyloferrin_A": {
+    "family": "staphyloferrin_A",
+    "projected": 1,
+    "n_siderodb_structures": 2,
+    "compound_id": "SD2-6E404A4AD73D8007",
+    "compound_name": "Staphyloferrin A",
+    "molecular_formula": "C17H24N2O14",
+    "average_mass": 480.379,
+    "inchikey": "VJSIXUQLTJCRCS-UHFFFAOYSA-N",
+    "smiles": "O=C(O)CC(O)(CC(=O)NCCCC(NC(=O)CC(O)(CC(=O)O)C(=O)O)C(=O)O)C(=O)O",
+    "chelator_ligand": "Alpha-Hydroxycarboxylate/Carboxylate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 2,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-B46B3C8393BCC3AC",
+        "compound_name": "staphyloferrin A",
+        "molecular_formula": "C17H24N2O14",
+        "average_mass": 480.379,
+        "inchikey": "VJSIXUQLTJCRCS-INUFPEASSA-N"
+      }
+    ]
+  },
+  "staphyloferrin_B": {
+    "family": "staphyloferrin_B",
+    "projected": 1,
+    "n_siderodb_structures": 2,
+    "compound_id": "SD2-27F3B4FFF520AE62",
+    "compound_name": "Staphyloferrin B",
+    "molecular_formula": "C16H24N4O11",
+    "average_mass": 448.385,
+    "inchikey": "SIAZVTIHOHTZDD-PWJLMRLQSA-N",
+    "smiles": "N[C@@H](CNC(=O)C[C@@](O)(CC(=O)NCCNC(=O)CCC(=O)C(=O)O)C(=O)O)C(=O)O",
+    "chelator_ligand": "Alpha-Aminocarboxylate/Alpha-Hydroxycarboxylate/Carboxylate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 6,
+    "n_bgc_products": 1,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-7858D52A98CFDD5D",
+        "compound_name": "Hemiaminal Staphyloferrin B",
+        "molecular_formula": "C16H24N4O11",
+        "average_mass": 448.385,
+        "inchikey": "QKTIWRCTWCCSTC-LHAHIAGJSA-N"
+      }
+    ]
+  },
+  "vibriobactin": {
+    "family": "vibriobactin",
+    "projected": 0,
+    "n_siderodb_structures": 1,
+    "compound_id": "SD2-5429F88BF689EA01",
+    "compound_name": "Vibriobactin",
+    "molecular_formula": "C35H39N5O11",
+    "average_mass": 705.721,
+    "inchikey": "LLMKLMMXMOTPRU-YOAXHERRSA-N",
+    "smiles": "C[C@@H]1OC(c2cccc(O)c2O)=N[C@H]1C(=O)NCCCN(CCCNC(=O)c1cccc(O)c1O)C(=O)[C@H]1N=C(c2cccc(O)c2O)O[C@@H]1C",
+    "chelator_ligand": "Catecholate/Hydroxyphenyloxazoline",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 2,
+    "n_bgc_products": 1,
+    "top_congeners": []
+  },
+  "vibrioferrin": {
+    "family": "vibrioferrin",
+    "projected": 0,
+    "n_siderodb_structures": 4,
+    "compound_id": "SD2-4FE5FEC91AB90DEB",
+    "compound_name": "Vibrioferrin",
+    "molecular_formula": "C16H22N2O12",
+    "average_mass": 434.354,
+    "inchikey": "IGQXNKDXMPSELX-BIAKFKOBSA-N",
+    "smiles": "C[C@@H](C(=O)NCCOC(=O)C[C@](O)(CC(=O)O)C(=O)O)N1C(=O)CCC1(O)C(=O)O",
+    "chelator_ligand": "Alpha-Hydroxycarboxylate/Carboxylate",
+    "biosynthetic_route": "NIS",
+    "n_reports": 4,
+    "n_bgc_products": 2,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-66881F4C4BFF9390",
+        "compound_name": "vibrioferrin",
+        "molecular_formula": "C16H22N2O12",
+        "average_mass": 434.354,
+        "inchikey": "IGQXNKDXMPSELX-OCJYXSBASA-N"
+      },
+      {
+        "compound_id": "SD2-FE1F6CBE3ADC0D78",
+        "compound_name": "Vibrioferrin B",
+        "molecular_formula": "C16H22N2O13",
+        "average_mass": 450.353,
+        "inchikey": "IBGKWLPJALECFC-BIAKFKOBSA-N"
+      },
+      {
+        "compound_id": "SD2-CADC8B73087CAC8B",
+        "compound_name": "Vibrioferrin C",
+        "molecular_formula": "C17H24N2O12",
+        "average_mass": 448.381,
+        "inchikey": "OYUJABWCLNIEIW-TZHYSIJRSA-N"
+      }
+    ]
+  },
+  "vulnibactin": {
+    "family": "vulnibactin",
+    "projected": 0,
+    "n_siderodb_structures": 3,
+    "compound_id": "SD2-91B174AB227819A9",
+    "compound_name": "Vulnibactin",
+    "molecular_formula": "C35H39N5O9",
+    "average_mass": 673.723,
+    "inchikey": "CYQRDZPBFHTFJZ-UARBJZRRSA-N",
+    "smiles": "CC1OC(c2ccccc2O)=NC1C(=O)NCCCN(CCCNC(=O)c1cccc(O)c1O)C(=O)[C@H]1N=C(c2ccccc2O)O[C@@H]1C",
+    "chelator_ligand": "Catecholate/Hydroxyphenyloxazoline",
+    "biosynthetic_route": "NRPS",
+    "n_reports": 1,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-191CAB307725AED9",
+        "compound_name": "Vulnibactin 2",
+        "molecular_formula": "C11H11NO4",
+        "average_mass": 221.212,
+        "inchikey": "RLUVVLOFTLKEDG-UHFFFAOYSA-N"
+      },
+      {
+        "compound_id": "SD2-DB6C3A9D3D0D4DF2",
+        "compound_name": "Vulnibactin 3",
+        "molecular_formula": "C24H30N4O6",
+        "average_mass": 470.526,
+        "inchikey": "OPCNBYUJAGAASS-UHFFFAOYSA-N"
+      }
+    ]
+  },
+  "yersiniabactin": {
+    "family": "yersiniabactin",
+    "projected": 1,
+    "n_siderodb_structures": 2,
+    "compound_id": "SD2-5D4C1D930C32B550",
+    "compound_name": "Yersiniabactin",
+    "molecular_formula": "C21H27N3O4S3",
+    "average_mass": 481.665,
+    "inchikey": "JHYVWAMMAMCUIR-VQNLDRKJSA-N",
+    "smiles": "CC(C)(C1=N[C@@](C)(C(=O)O)CS1)[C@H](O)[C@@H]1CSC([C@H]2CSC(c3ccccc3O)=N2)N1",
+    "chelator_ligand": "Alpha-Aminocarboxylate/Hydroxyphenylthiazoline",
+    "biosynthetic_route": "Hybrid NRPS/PKS",
+    "n_reports": 20,
+    "n_bgc_products": 0,
+    "top_congeners": [
+      {
+        "compound_id": "SD2-70097E193B1E1F71",
+        "compound_name": "yersiniabactin",
+        "molecular_formula": "C21H27N3O4S3",
+        "average_mass": 481.665,
+        "inchikey": "JHYVWAMMAMCUIR-NIJJZIDKSA-N"
+      }
+    ]
+  }
+}

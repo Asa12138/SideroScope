@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      VECLIB_MAXIMUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install SideroScope
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install .
+
+      - name: Run unit and integration test suites
+        run: |
+          python -m unittest discover -s tests -p 'test_*.py' -v
+
+      - name: Smoke-test CLI workflows and checksum verification
+        run: |
+          sideroscope doctor --no-db --json
+          sideroscope demo --no-db -o /tmp/sideroscope_demo
+          sideroscope verify /tmp/sideroscope_demo
+          sideroscope annotate examples/genomes --no-db -o /tmp/sideroscope_genomes
+          sideroscope verify /tmp/sideroscope_genomes
+          sideroscope annotate examples/genomes \
+            --no-db \
+            --abundances examples/community/abundances.tsv \
+            --pairs examples/community/pairs.tsv \
+            -o /tmp/sideroscope_e2e
+          sideroscope verify /tmp/sideroscope_e2e

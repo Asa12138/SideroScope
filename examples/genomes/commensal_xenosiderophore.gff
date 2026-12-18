@@ -1,0 +1,8 @@
+##gff-version 3
+##sequence-region COMM_CHR1 1 3850000
+COMM_CHR1	SideroScope	CDS	1200	2050	.	+	0	ID=cds-COMM_0001;locus_tag=COMM_0001;gene=rplB;product=50S ribosomal subunit protein L2
+COMM_CHR1	SideroScope	CDS	18500	20600	.	+	0	ID=cds-COMM_0002;locus_tag=COMM_0002;gene=chuA;product=heme outer-membrane TonB-dependent receptor ChuA
+COMM_CHR1	SideroScope	CDS	54200	56500	.	-	0	ID=cds-COMM_0003;locus_tag=COMM_0003;gene=xusA;product=xenosiderophore enterobactin receptor XusA
+COMM_CHR1	SideroScope	CDS	82000	83800	.	+	0	ID=cds-COMM_0004;locus_tag=COMM_0004;gene=rpsA;product=30S ribosomal subunit protein S1
+COMM_CHR1	SideroScope	CDS	122000	124300	.	+	0	ID=cds-COMM_0005;locus_tag=COMM_0005;gene=fhuA;product=ferrichrome outer-membrane receptor FhuA
+COMM_CHR1	SideroScope	CDS	156000	158600	.	-	0	ID=cds-COMM_0006;locus_tag=COMM_0006;gene=gyrA;product=DNA gyrase subunit A
